@@ -26,8 +26,13 @@ generation service, no credits, no watermark.
 
 **Claude Code**
 
+Run these one at a time:
+
 ```
 /plugin marketplace add theandroguy/voxel-lyric-video
+```
+
+```
 /plugin install voxel-lyric-video@voxel-lyric-video
 ```
 
@@ -55,17 +60,64 @@ You also need [Blender 5](https://www.blender.org/download/), [Python 3](https:/
 
 ## Use it
 
-Give your agent the audio and the words:
+Open your agent in the folder that holds your song, then copy a prompt and fill it in.
 
-> Make a voxel lyric video for `song.mp3`. Here are the lyrics: …
+### Quick start
 
-It finds when each word is sung, plans a world for every line, shows you stills, and renders:
+```text
+Make a voxel lyric video for song.mp3.
 
-- `song.mp4`: 1080×1920, 30 fps, for Shorts, Reels and Status
-- `song-whatsapp.mp4`: a small copy that is easy to send
+Lyrics:
+<paste every line that is sung, including repeats>
+```
 
-Want to steer it? Say so in plain words: *"set the second line on a train"*, *"make the ending warmer"*,
-*"she should wear red"*. Only the scenes you change are rendered again.
+That is enough. The agent times the words, invents a world for each line and shows you pictures along the way.
+
+### Direct it yourself
+
+Keep the lines you care about and delete the rest.
+
+```text
+Make a voxel lyric video for song.mp3.
+
+Story: two friends meet on a train and say goodbye at the last station
+Mood: warm and nostalgic, 1970s India
+Characters: a boy in a green shirt, a girl in a white dress
+Colours: sunset orange and deep blue, with red for the most important words
+Must include: a steam train, rain on the window, a red umbrella
+Ending: the train lights turn into stars
+Avoid: hearts
+
+Show me the storyboard and still pictures before the final render.
+
+Lyrics:
+<paste every line that is sung, including repeats>
+```
+
+### Change something
+
+Just say what you want. Only the scenes you change are rendered again.
+
+| You want | Say |
+|---|---|
+| A different world | `Set line 3 in a night market instead of a street` |
+| A new look | `Make the ending warmer and brighter` |
+| Better timing | `The word "sapna" appears too early in line 5` |
+| Easier reading | `The words in line 2 are hard to read against the clouds` |
+
+### For the best result
+
+- Cut the song to the part you want first. 30 to 75 seconds works best.
+- Paste the lyrics exactly as they are sung, one line per row. A missing line throws off the timing.
+- Hindi can be in Devanagari or in Roman letters. The video shows Devanagari unless you ask for something else.
+- Name real things: *"a tea stall in the rain"* gives a better scene than *"something emotional"*.
+
+### What you get
+
+| File | For |
+|---|---|
+| `songs/<name>/<name>.mp4` | Shorts, Reels and Status: 1080×1920, 30 fps |
+| `songs/<name>/<name>-whatsapp.mp4` | Sending to people: a small copy |
 
 ## Twelve worlds to start from
 

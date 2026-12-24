@@ -13,7 +13,8 @@ holding this file. Run commands from the user's working folder: projects are cre
 
 1. An audio file, already cut to the part they want. 30 to 75 seconds works best.
 2. The lyrics, every sung line including repeats.
-3. Optional: a reference video or a mood. If they give a video, look at frames of it before designing.
+3. Optional: a story, mood, characters, colours, must-haves, an ending, or a reference video. Follow what they give.
+   If they ask to approve the storyboard or stills, stop there and wait for their answer. If they give a video, look at frames of it before designing.
 
 Don't ask about anything else you can decide yourself. The song and lyrics must be ones they have the right to use;
 say once that platforms may claim or mute copyrighted music.
@@ -39,7 +40,8 @@ if one is missing, ask before installing it.
 **lyrics.txt**: one sung line per row, `roman words | words to show`, with equal word counts:
 `chaand tale hum tum muskuraye | चाँद तले हम तुम मुस्कुराए`. The roman side is a-z only and spelled as it sounds,
 because it drives the alignment. For lyrics already in Latin letters, repeat the line on both sides.
-Fix obvious spelling slips in what the user pasted.
+Fix obvious spelling slips in what the user pasted. If they
+pasted Hindi in Roman letters, write the Devanagari side yourself, unless they want Roman letters on screen.
 
 **Check the alignment.** Lines should start where singing starts. Words marked low confidence may be off; correct
 `s` and `e` in words.json by hand. A whole line that is off usually means a missing or extra line in lyrics.txt.
