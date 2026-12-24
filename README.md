@@ -8,6 +8,7 @@
   <a href="#install"><img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-skill-D97757?style=for-the-badge"></a>
   <a href="#install"><img alt="Codex" src="https://img.shields.io/badge/Codex-skill-111111?style=for-the-badge"></a>
   <a href="#install"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-skill-4B5563?style=for-the-badge"></a>
+  <a href="#install"><img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-skill-1A73E8?style=for-the-badge"></a>
   <a href="https://www.blender.org"><img alt="Blender 5" src="https://img.shields.io/badge/Blender-5.x-E87D0D?style=for-the-badge&logo=blender&logoColor=white"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-ff2338?style=for-the-badge"></a>
 </p>
@@ -36,7 +37,9 @@ Run these one at a time:
 /plugin install voxel-lyric-video@voxel-lyric-video
 ```
 
-**Codex, Cursor and other agents that read `SKILL.md`**
+**Codex, Cursor, Antigravity and other agents that read `SKILL.md`**
+
+Run this in a terminal, in the folder you will work in:
 
 ```
 npx skills add theandroguy/voxel-lyric-video
@@ -52,6 +55,7 @@ Clone the repo and copy the folder `skills/voxel-lyric-video` to where your agen
 | Claude Code | `~/.claude/skills/voxel-lyric-video` |
 | Codex | `~/.agents/skills/voxel-lyric-video` |
 | Cursor | `~/.cursor/skills/voxel-lyric-video` |
+| Antigravity | `.agents/skills/voxel-lyric-video` in your project, or `~/.gemini/config/skills/voxel-lyric-video` for all projects |
 
 </details>
 
@@ -191,9 +195,11 @@ change the font in `make.py`.
 </details>
 
 <details>
-<summary><b>Does it run on Mac and Linux?</b></summary>
+<summary><b>What has it been tested with?</b></summary>
 
-The scripts look for Blender and Chrome on all three systems, but only Windows 11 has been tested. If something
+Full videos have been made with Claude Code on Windows 11. The skill also installs for Codex, Cursor and Antigravity,
+but no full video has been made with them yet. On Mac and Linux the scripts look for Blender and Chrome in the usual
+places, but this is untested. If something
 isn't found, set `BLENDER` or `CHROME` to its full path. Reports are welcome.
 </details>
 
