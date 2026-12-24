@@ -1,0 +1,14 @@
+{
+  "name": "voxel-lyric-video",
+  "description": "3D voxel lyric videos, made by your AI agent and rendered locally in Blender.",
+  "owner": {
+    "name": "theandroguy"
+  },
+  "plugins": [
+    {
+      "name": "voxel-lyric-video",
+      "source": "./",
+      "description": "Turn a song and its lyrics into a 3D voxel music video, rendered locally in Blender."
+    }
+  ]
+}

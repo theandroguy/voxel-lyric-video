@@ -1,0 +1,10 @@
+{
+  "name": "voxel-lyric-video",
+  "description": "Turn a song and its lyrics into a 3D voxel music video, rendered locally in Blender.",
+  "version": "1.0.0",
+  "author": { "name": "theandroguy", "url": "https://github.com/theandroguy" },
+  "homepage": "https://github.com/theandroguy/voxel-lyric-video",
+  "repository": "https://github.com/theandroguy/voxel-lyric-video",
+  "license": "MIT",
+  "keywords": ["lyric-video", "music-video", "voxel", "blender", "hindi", "kinetic-typography", "shorts"]
+}
